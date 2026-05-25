@@ -1,4 +1,4 @@
-# MineSafe Tracker 🛠️🛡️
+# MineSafe Tracker 
 
 MineSafe Tracker es una aplicación web para el registro, gestión, auditoría y seguimiento de incidentes dentro de operaciones mineras.
 
