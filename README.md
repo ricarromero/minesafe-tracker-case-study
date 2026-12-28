@@ -1,103 +1,56 @@
-# MineSafe Tracker 
+# MineSafe Tracker: gestión de incidentes para minería
 
-MineSafe Tracker es una aplicación web para el registro, gestión, auditoría y seguimiento de incidentes dentro de operaciones mineras.
+Aplicación web para registrar incidentes en operaciones mineras, seguir las acciones correctivas y conservar un historial de cambios.
 
-El proyecto está pensado como una solución orientada a empresas mineras, áreas de Seguridad e Higiene, supervisores y operarios que necesitan registrar incidentes, controlar acciones correctivas y consultar indicadores de seguridad.
+> **Estado:** proyecto propio de aprendizaje, sin uso en producción. Este repositorio presenta el proyecto; el código fuente es privado.
 
-> Este repositorio funciona como presentación pública del proyecto.  
-> El código fuente completo se mantiene en un repositorio privado por motivos de seguridad, configuración interna y protección del desarrollo.
+## El problema
 
-## 📌 Problema
+Cuando los incidentes se registran en planillas y mensajes sueltos, cuesta saber qué se corrigió, quién lo hizo y qué sectores tienen más riesgo.
 
-En muchas operaciones industriales o mineras, el registro de incidentes puede depender de planillas, mensajes informales o reportes dispersos.
+## La solución
 
-Esto dificulta:
+MineSafe reúne esa información en un solo sistema. Un incidente crítico no se puede cerrar mientras tenga tareas pendientes.
 
-- La trazabilidad de incidentes
-- El seguimiento de acciones correctivas
-- La consulta de indicadores
-- La auditoría de cambios
-- La identificación de sectores con mayor riesgo
+## Seguridad y trazabilidad
 
-## 💡 Solución
+- **Acceso por roles:** Administrador, Seguridad e Higiene, Supervisor y Operario, cada uno con sus permisos.
+- **Auditoría:** historial cronológico de los cambios.
+- **Regla de cierre:** bloquea el cierre de incidentes críticos con tareas pendientes.
+- **Validación:** controla los datos ingresados en los formularios.
 
-MineSafe Tracker centraliza la gestión de incidentes en una aplicación web con roles, dashboard, reportes, auditoría y seguimiento de acciones correctivas.
+## Funcionalidades
 
-El sistema permite que cada tipo de usuario acceda a funciones según su responsabilidad dentro de la operación.
-
-## 🚀 Funcionalidades principales
-
-- Autenticación basada en roles
 - Registro de incidentes, actos inseguros y condiciones inseguras
-- Gestión de evidencias fotográficas y documentos
-- Dashboard con indicadores y gráficos
+- Evidencias fotográficas y documentos
 - Seguimiento de acciones correctivas
-- Bloqueo de cierre para incidentes críticos con tareas pendientes
-- Auditoría e historial cronológico de cambios
+- Tablero con indicadores y gráficos
 - Notificaciones internas
 - Exportación de reportes en CSV
-- Modo demo local sin configuración externa
+- Modo demo local, sin configuración externa
 
-## 🛠️ Stack tecnológico
+## Tecnologías
 
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- Supabase
-- Recharts
-- React Hook Form
-- Zod
-- Lucide React
+| Área | Herramientas |
+|---|---|
+| Aplicación | Next.js (App Router), React, TypeScript |
+| Interfaz | Tailwind CSS, Recharts, Lucide React |
+| Formularios y validación | React Hook Form, Zod |
+| Datos | Almacenamiento local para la demo, Supabase opcional |
 
-## 🧱 Arquitectura general
+## Qué aprendí
 
-El sistema está organizado con una arquitectura web moderna basada en Next.js App Router.
+- Modelar roles y permisos
+- Traducir reglas de seguridad operativa a reglas del sistema
+- Separar la aplicación de la forma en que se guardan los datos
 
-Cuenta con:
+## Próximos pasos
 
-- Vistas protegidas para el panel principal
-- Componentes reutilizables
-- Tipado estricto con TypeScript
-- Adaptador de persistencia dual
-- Modo demo local
-- Integración opcional con Supabase para producción
+- Uso sin conexión
+- Integración con mapas
+- Avisos por WhatsApp o email
+- Más métricas de seguridad e higiene
 
-## 👥 Roles del sistema
+## Autor
 
-- Administrador
-- Seguridad e Higiene
-- Supervisor
-- Operario
-
-Cada rol tiene permisos específicos para registrar, consultar, gestionar o auditar información.
-
-## 📸 Capturas
-
-Próximamente se agregarán capturas del sistema.
-
-## 📚 Aprendizajes
-
-Durante el desarrollo de este proyecto trabajé en:
-
-- Modelado de roles y permisos
-- Diseño de interfaces para sistemas empresariales
-- Organización de componentes en Next.js
-- Validación de formularios con TypeScript
-- Visualización de datos con gráficos
-- Diseño de reglas de negocio para flujos críticos
-- Pensamiento de producto aplicado a una necesidad real del sector minero
-
-## 🔒 Estado del código
-
-El código fuente completo se mantiene en un repositorio privado.
-
-Este repositorio público tiene como objetivo presentar el proyecto, su arquitectura, funcionalidades y alcance técnico.
-
-## 🔮 Mejoras futuras
-
-- Modo offline PWA
-- Integración con mapas reales
-- Notificaciones externas por WhatsApp o email
-- Clasificación automática de riesgos con IA
-- Panel avanzado de métricas HSE
+Desarrollo individual de Ricardo Romero · [GitHub](https://github.com/ricarromero) · [LinkedIn](https://linkedin.com/in/ricardo-octavio-romero-896860263)
